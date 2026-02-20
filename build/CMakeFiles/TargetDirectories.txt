@@ -1,0 +1,4 @@
+/home/keni_garcia/Documents/PI/taller_segmentacion/build/CMakeFiles/parte_a.dir
+/home/keni_garcia/Documents/PI/taller_segmentacion/build/CMakeFiles/parte_b.dir
+/home/keni_garcia/Documents/PI/taller_segmentacion/build/CMakeFiles/edit_cache.dir
+/home/keni_garcia/Documents/PI/taller_segmentacion/build/CMakeFiles/rebuild_cache.dir
